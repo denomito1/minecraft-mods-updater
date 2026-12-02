@@ -33,6 +33,7 @@ go.work.sum
 *.sublime-workspace
 
 dist/
+mods/
 
 # Editor/IDE
 # .idea/
