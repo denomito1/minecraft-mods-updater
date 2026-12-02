@@ -32,6 +32,8 @@ go.work.sum
 *.sublime-project
 *.sublime-workspace
 
+.dist/
+
 # Editor/IDE
 # .idea/
 # .vscode/
