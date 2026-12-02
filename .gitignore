@@ -32,7 +32,7 @@ go.work.sum
 *.sublime-project
 *.sublime-workspace
 
-.dist/
+dist/
 
 # Editor/IDE
 # .idea/
